@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link href="popup.css" rel="stylesheet" type="text/css" />
+    <script src="lib/xlsx.full.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div>
+        <div class="title">Your bookmarks for this video</div>
+
+        <div class="bookmarks" id="bookmarks"></div>
+
+        <div class="export-buttons">
+          <button id="export-csv-btn" class="export-btn">Export to CSV</button>
+        </div>
+
+        <!-- CSV Upload Section (add this before or after your export buttons) -->
+        <div class="upload-section">
+          <button id="upload-csv-btn" class="upload-btn">
+            Import CSV Bookmarks
+          </button>
+          <input
+            type="file"
+            id="csv-file-input"
+            accept=".csv"
+            style="display: none"
+          />
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
